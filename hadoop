@@ -1,0 +1,9 @@
+step 1 : sudo apt-get update 
+step 2 : sudo apt-get install default-jdk
+step 3 : sudo addgroup hadoop
+step 4 : sudo adduser --ingroup hadoop tharane
+"After this there will be password prompted (enter any password)"
+step 5 : sudo adduser tharane sudo
+step 6 : sudo apt-get install openssh-server
+step 7 : su - tharane
+step 8 : ssh-keygen  
